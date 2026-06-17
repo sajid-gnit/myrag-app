@@ -1,4 +1,4 @@
-pip install langchain-community pypdf
+pip install langchain-community pypdf numpy
 
 pip install -qU langchain-ollama
 
